@@ -116,6 +116,19 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .add{margin-top:auto;min-height:44px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:800}
 .add.done{background:var(--red);color:#fff}
 .note{color:var(--mute);font-size:13px;margin:0}
+@media(max-width:600px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .info{padding:10px 10px 12px;gap:8px}
+  .info h3{font-size:14px}
+  .info .row{flex-direction:column;align-items:flex-start!important;gap:2px}
+  .price{font-size:14px}
+  .sizes{gap:4px}
+  .sz{min-width:0;flex:1;min-height:34px;font-size:12px;padding:0}
+  .add{min-height:40px;font-size:13px}
+  .badge{font-size:10px;padding:2px 7px;top:6px;left:6px}
+  .cath{font-size:22px}
+}
+
 </style>
 <section class="band" id="shop"><div class="wrap">
   <h2>The drop</h2>
